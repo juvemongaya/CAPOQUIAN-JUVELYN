@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capoquian</title> 
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body>
+    <div id="main_content"> 
+        <div  id="header">
+            <h1>Capoquian's Website<i class="fa-solid fa-crown"></i></h1>
+        </div>
+        <div  id="navigation">
+            <div>
+                <a href="login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i>Log in</a>
+            </div>
+            <div>
+            <a href="home.html"><i class="fa-solid fa-house"></i>Home</a>
+            </div>
+            <div>
+            <a href="contact.html"><i class="fa-solid fa-address-book"></i>Contact</a>
+            </div>
+            <div>
+            <a href="about.html"><i class="fa-solid fa-address-card"></i>About</a>
+            </div>
+            <div>
+            <a href="help.html"><i class="fa-solid fa-handshake-angle"></i>Help</a>
+            </div>
+            <div>
+            <a href="exit.html"><i class="fa-solid fa-door-open"></i>Exit</a>
+            </div>
+          </div>
+
+    <title>Saved Personal Data</title>
+    <div class="container">
+
+        <div class="form-section">
+            <h2>Please Enter Information</h2>
+
+            <input type="text" id="firstname" placeholder="Firstname"><br><br>
+            <input type="text" id="middlename" placeholder="Middlename"><br><br>
+            <input type="text" id="lastname" placeholder="Lastname"><br><br>
+            <input type="number" id="age" placeholder="Age"><br><br>
+            <input type="email" id="email" placeholder="Email"><br><br>
+
+            <button onclick="saveData()">Save</button>
+        </div>
+
+        <div class="table-section">
+            <h2>Saved Personal Data</h2>
+
+            <table border ="1" id="dataTable">
+                <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Middle Name</th>
+                        <th>Last Name</th>
+                        <th>Age</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+    
+<h8>User List</h8>
+<h5><button onclick="showUsers()">Show Users</button></h5>
+
+<p id="output"></p>
+
+<script>
+
+    let users = [
+        { name: "Juve", age: 19 },  
+        { name: "Paul", age: 21 },
+        { name: "Lloyd", age: 17 }
+    ];
+
+    function showUsers() {
+        let text = "<h4>This is my friends:</h4>";
+
+        for (let i = 0; i < users.length; i++) {
+
+            if (users[i].age >= 18) {
+                text += users[i].name + " is an adult.<br>";
+            } else {
+                text += users[i].name + " is a minor.<br>";
+            }
+        }
+
+        document.getElementById("output").innerHTML = text;
+        
+
+    } 
+
+    
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
+      

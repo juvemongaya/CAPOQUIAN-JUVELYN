@@ -1,0 +1,196 @@
+body{
+    text-align: center;
+    background-image: url(juve.jpg);
+    background-size: cover;
+}
+ #main_content{
+    display: grid;
+    grid-template-areas: 
+    'header header header header header'
+    'navigation content content content content'
+    'navigation content content content content'
+    'footer footer footer footer footer';
+    text-align: center;
+}
+#header{
+    grid-area: header;
+    text-align: center;
+}
+#navigation{
+    grid-area: navigation ;
+    text-align: left;
+}
+#navigation a{
+    text-decoration: none;
+    color: black;
+    text-align: left;
+}
+#content{
+    grid-area: content;
+    text-emphasis: none;
+    text-align: center;
+}
+#footer{
+    grid-area: footer;
+    text-align: center;
+    justify-content: space-between;
+    display: inline-flex;
+}
+#footer a{
+    text-decoration: none;
+}
+
+#footer_content{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    text-align: center;
+}
+#footer_text{
+    text-align: center;
+}
+#footer_text a{
+    text-align: center;
+    display: block;
+}
+
+ body.home{
+    background-image: url(juv.jpg);
+ }
+
+    #message {
+        color: red;
+    }
+
+    body {
+    margin: 0;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body.home {
+    background-image: url(home.jpg);
+}
+
+body.index  {
+    background-image: url(index.jpg);
+}
+
+body.login {
+    background-image: url(login.jpg);
+}
+
+body.about {
+    background-image: url(abouts.jpg);
+}
+
+body.contact {
+    background-image: url(contact.jpgs.webp);
+}
+
+body.help {
+    background-image: url(helps.jpg);
+}
+
+body.exit {
+    background-image: url(exit.jpg);
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.form-section {
+    width: 40%;
+}
+
+input {
+    display: block;
+    width: 250px;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.table-section {
+    width: 50%;
+}
+
+table {
+    border-collapse: collapse;
+    
+}
+
+th, td {
+    border: 1px solid black;
+}
+
+body.container {
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.contact-form {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    width: 300px;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form h2 {
+    text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00bfff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container {
+    display: flex;
+}
+
+.error {
+    border: 2px solid red
+}
